@@ -1,26 +1,15 @@
-Cadastrar Aluno
-Cadastrar Enturmação
-Cadastrar Disciplina
-Cadastrar Professor
-Cadastrar Responsável
-Gerar Mensalidade
-Requerer Mudança de Turma
-Cancelar Enturmação
-Manter Ficha Financeira
-Fazer Integração do Sistema com o Banco
-Gerar Relatório
-Fazer Consolidação Bancaria 
-Cancelar Mensalidades
-Receber Pagamento
-Efetuar Baixa do Sistema
-Imprimir Recibo do Pagamento
-Efetuar Notas Online
-Efetuar Trabalhos Online
-Efetuar Avaliação Online
-Consultar Notas
-Acessar Agenda de Avaliação
-Consultar Extrato de Mensalidade
-Imprimir Relatório de Ficha Acadêmica
-Imprimir Relatório de Ficha Financeira do Aluno
-Imprimir Relatório de Alunos por Turma
-Imprimir Relatório de Extrato de Mensalidade
+## Sistema acadêmico
+
+### Cadastro
+1. Cadastrar Aluno
+2. Cadastrar Enturmação
+3. Cadastrar Disciplina
+4. Cadastrar Professor
+5. Cadastrar Responsável
+
+### Financeiro
+
+
+### Acadêmico 
+
+### Relatório
