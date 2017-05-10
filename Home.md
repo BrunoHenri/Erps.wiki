@@ -3,7 +3,7 @@
 ## Cadastro
 
 * Cadastrar Aluno
-* Cadastrar Enturmação
+* [Cadastrar Enturmação](https://github.com/BrunoHenri/Erps/wiki/Cadastrar-Enturma%C3%A7%C3%A3o) 
 * Cadastrar Disciplina
 * Cadastrar Professor
 * Cadastrar Responsável
