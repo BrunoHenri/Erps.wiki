@@ -2,7 +2,7 @@
 
 ## Cadastro
 
-* Cadastrar Aluno
+* [Cadastrar Aluno](https://github.com/BrunoHenri/Erps/wiki/Cadastrar-Aluno)
 * [Cadastrar Enturmação](https://github.com/BrunoHenri/Erps/wiki/Cadastrar-Enturma%C3%A7%C3%A3o) 
 * Cadastrar Disciplina
 * Cadastrar Professor
