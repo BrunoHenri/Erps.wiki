@@ -39,8 +39,9 @@ Efetuar o cadastro do aluno no sistema
 5. Endereço
 6. RG
 7. CPF
-8. Dados do Responsável Acadêmico
-9. Dados do Responsável Financeiro  
+8. Data de Nascimento
+9. Dados do Responsável Acadêmico
+10. Dados do Responsável Financeiro  
 
 ### REGRAS DE NEGÓCIO
 
