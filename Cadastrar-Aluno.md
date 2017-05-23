@@ -30,12 +30,17 @@ Efetuar o cadastro do aluno no sistema
 
 ### ESTRUTURAS DE DADOS
 
-****(ALUNO)
+**(ALUNO)**
 
 1. Nome
 2. Curso
 3. Disciplina
 4. Ano Letivo
+5. Endereço
+6. RG
+7. CPF
+8. Dados do Responsável Acadêmico
+9. Dados do Responsável Financeiro  
 
 ### REGRAS DE NEGÓCIO
 
