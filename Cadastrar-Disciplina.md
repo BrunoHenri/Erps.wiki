@@ -1,18 +1,18 @@
-#Cadastrar Disciplina
+# Cadastrar Disciplina
 
-###DESCRIÇÃO
+### DESCRIÇÃO
 
 Efetuar o das disciplinas dos alunos e dos professores no sistema.
 
-###ATORES
+### ATORES
 
 1. Funcionário da Secretaria
 
-###PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
 
 1. Ter um professor cadastrado como responsável da disciplina.
 
-###FLUXO PRINCIPAL
+### FLUXO PRINCIPAL
 
 1. Usuário acessa o cadastro de disciplinas.
 2. Sistema exibe as disciplinas já cadastrados (exibir todos os campos do cadastro)
@@ -22,7 +22,7 @@ Efetuar o das disciplinas dos alunos e dos professores no sistema.
 6. O sistema valida as informações de acordo com as regras: RN1 e R2.
 7. Sistema exibe mensagem de sucesso "Disciplina cadastrado com sucesso"
 
-###FLUXOS ALTERNATIVOS
+### FLUXOS ALTERNATIVOS
 
 ** Nome da Disciplina **
 
@@ -36,7 +36,7 @@ Efetuar o das disciplinas dos alunos e dos professores no sistema.
 2. NOME DISCIPLINA
 3. CARGA HORARIA.
 
-###REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
 **(R1)** Validar o nome do responsável
 
