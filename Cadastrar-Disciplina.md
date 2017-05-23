@@ -30,7 +30,7 @@ Efetuar o cadastro das disciplinas dos alunos e dos professores no sistema.
 
 ### ESTRUTURAS DE DADOS
 
-**(ALUNO)**
+**(DISCIPLINA)**
 
 1. PROFESSOR RESPONSÁVEL
 2. NOME DISCIPLINA
