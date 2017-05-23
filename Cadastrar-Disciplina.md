@@ -30,7 +30,7 @@ Efetuar o das disciplinas dos alunos e dos professores no sistema.
 
 ### ESTRUTURAS DE DADOS
 
-****(ALUNO)
+**(ALUNO)**
 
 1. PROFESSOR RESPONSÁVEL
 2. NOME DISCIPLINA
