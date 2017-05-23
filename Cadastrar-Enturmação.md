@@ -32,7 +32,7 @@ Efetuar o cadastro de turmas no sistema.
 
 ### ESTRUTURAS DE DADOS
 
-****(TURMA)
+**(TURMA)**
 
 1. Nome
 2. Curso
