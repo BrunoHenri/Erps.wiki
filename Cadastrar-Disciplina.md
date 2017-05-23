@@ -2,7 +2,7 @@
 
 ### DESCRIÇÃO
 
-Efetuar o das disciplinas dos alunos e dos professores no sistema.
+Efetuar o cadastro das disciplinas dos alunos e dos professores no sistema.
 
 ### ATORES
 
