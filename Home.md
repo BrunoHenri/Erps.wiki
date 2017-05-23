@@ -6,7 +6,7 @@
 * [Cadastrar Enturmação](https://github.com/BrunoHenri/Erps/wiki/Cadastrar-Enturma%C3%A7%C3%A3o) 
 * [Cadastrar Disciplina](https://github.com/BrunoHenri/Erps/wiki/Cadastrar-Disciplina)
 * [Cadastrar Professor](https://github.com/BrunoHenri/Erps/wiki/Cadastro-de-Professor)
-* Cadastrar Responsável
+* [Cadastrar Responsável](https://github.com/BrunoHenri/Erps/wiki/Cadastrar-Respons%C3%A1vel)
 
 ## Financeiro
 
