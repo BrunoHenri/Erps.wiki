@@ -36,7 +36,8 @@ Efetuar o cadastro do responsável do aluno no sistema.
 2. CPF
 3. RG
 4. IDADE
-5. ALUNO Á SER RESPONSÁVEL.
+5. ENDEREÇO
+6. ALUNO Á SER RESPONSÁVEL.
 
 ### REGRAS DE NEGÓCIO
 
