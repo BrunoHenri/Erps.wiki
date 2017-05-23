@@ -30,12 +30,13 @@ Efetuar o cadastro de professor no sistema.
 
 ### ESTRUTURAS DE DADOS
 
-****(TURMA)
+**(PROFESSOR)**
 
 1. Nome
-2. Curso
-3. Disciplina
-4. Ano Letivo
+2. Endereço
+3. RG
+4. CPF
+5. Matéria responsável 
 
 ### REGRAS DE NEGÓCIO
 
