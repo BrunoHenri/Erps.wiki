@@ -24,7 +24,7 @@ Efetuar o cadastro do responsável do aluno no sistema.
 
 ### FLUXOS ALTERNATIVOS
 
-** Nome de responsável duplicado **
+**Nome de responsável duplicado**
 
 1. Sistema valida regra de negocio RN1
 
@@ -32,11 +32,11 @@ Efetuar o cadastro do responsável do aluno no sistema.
 
 **(RESPONSÁVEL)**
 
-NOME
-CPF
-RG
-IDADE
-ALUNO Á SER RESPONSÁVEL.
+1. NOME
+2. CPF
+3. RG
+4. IDADE
+5. ALUNO Á SER RESPONSÁVEL.
 
 ### REGRAS DE NEGÓCIO
 
