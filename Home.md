@@ -23,6 +23,7 @@
 
 ## Acadêmico
 
+* Enturmar Aluno
 * Requerer Mudança de Turma
 * Cancelar Enturmação
 * Manter Ficha Financeira *Fazer Integração do Sistema com o Banco
