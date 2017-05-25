@@ -23,9 +23,9 @@
 
 ## Acadêmico
 
-* Enturmar Aluno
-* Requerer Mudança de Turma
+* [Enturmar Aluno](Enturmar Aluno)
 * Cancelar Enturmação
+* Requerer Mudança de Turma
 * Manter Ficha Financeira *Fazer Integração do Sistema com o Banco
 * Efetuar Notas Online
 * Efetuar Trabalhos Online
