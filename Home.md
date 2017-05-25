@@ -10,8 +10,8 @@
 
 ## Financeiro
 
-* Gerar Mensalidade
-* Requerer Mudança de Turma
+* [Gerar Mensalidade](Gerar Mensalidade)
+* [Requerer Mudança de Turma](Requerer Mudança de Turma)
 * Manter Ficha Financeira
 * Fazer Integração do Sistema com o Banco
 * Gerar Relatório
