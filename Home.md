@@ -23,7 +23,7 @@
 
 ## Acadêmico
 
-* [Enturmar Aluno](Enturmar Aluno)
+* [Enturmar Aluno](Enturmar-Aluno)
 * Cancelar Enturmação
 * Requerer Mudança de Turma
 * Manter Ficha Financeira *Fazer Integração do Sistema com o Banco
