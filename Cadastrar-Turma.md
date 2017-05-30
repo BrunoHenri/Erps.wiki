@@ -18,7 +18,7 @@ Efetuar o cadastro de turmas no sistema.
 1. Usuário acessa o cadastro de turmas
 2. Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
 3. Usuário seleciona a opção "INCLUIR"
-4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLICA.
+4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA.
 5. O usuário preenche todos os campos e clica em "SALVAR"
 6. O sistema valida as informações de acordo com as regras: RN1, RN2
 7. Sistema exibe mensagem de sucesso "Turma salva com sucesso"
