@@ -32,9 +32,9 @@ Efetuar a inclusão do aluno em uma turma.
 
 **Fluxo alternativo - passo 8
 
-Usuário seleciona mais alunos do que permite no cadastro da turma
-O sistema exibe mensagem "Limite de turma ultrapassado"
-O sistema não efetua a enturmação
+1. Usuário seleciona mais alunos do que permite no cadastro da turma
+2. O sistema exibe mensagem "Limite de turma ultrapassado"
+3. O sistema não efetua a enturmação
 
 ### ESTRUTURAS DE DADOS
 
