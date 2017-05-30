@@ -10,7 +10,7 @@ Efetuar a inclusão do aluno em uma turma.
 1. Funcionário da secretaria 
 
 ### Pré-condições
-1. [Cadastrar Aluno](https://github.com/BrunoHenri/Erps/wiki/Cadastrar-Aluno]
+1. [Cadastrar Aluno](https://github.com/BrunoHenri/Erps/wiki/Cadastrar-Aluno)
 2. [Cadastrar Turma](Cadastrar-Turma)
 
 ### Fluxo principal
