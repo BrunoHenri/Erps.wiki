@@ -1,4 +1,4 @@
-## Cadastrar Enturmação
+## Cadastrar Turma
 
 ### DESCRIÇÃO
 
