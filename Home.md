@@ -12,7 +12,7 @@
 
 * [Gerar Mensalidade](Gerar-Mensalidade)
 * [Manter Ficha Financeira](Manter-Ficha-Financeira)
-* Fazer Integração do Sistema com o Banco
+* [Fazer Integração do Sistema com o Banco](Fazer-Integração-do-Sistema-com-o-Banco)
 * Gerar Relatório
 * Fazer Consolidação Bancaria
 * Cancelar Mensalidades
