@@ -20,16 +20,16 @@ Gera boleto da mensalidade.
 4. Sistema exibe a tela o boleto emitido
 
 ### Fluxo alternativo
-**(A1) Fluxo Alternativo**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
 
 ### Estrutura de dados
-**(Estrutura 1)**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**(GERAR BOLETO)**
+1. Nome do Pagador.
+2. Valor a pagar.
+3. Método de pagamento.
 
 ### Regra de negócio
-**(RN1)**(Regra de Negocio 1)
+**(R1)** Gerar Segunda.
+* Gera a segunda via de boleto.
+
+**(R2)** Boleto Vencido
+* Gera um novo boleto com os juros adicionados ao valor total do mês.
